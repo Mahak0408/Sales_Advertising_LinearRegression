@@ -1,4 +1,3 @@
-# Sales_Advertising_LinearRegression
 # Sales Prediction from Advertising Spend (Simple Linear Regression)
 
 A mini project from my AIML & Data Science internship. It studies the linear relationship between advertising spend and sales for a dietary weight control product, and predicts sales using Simple Linear Regression.
